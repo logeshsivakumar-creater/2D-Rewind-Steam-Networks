@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rewind Steam Networks</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-shell">
+    <header id="hud">
+      <div class="hud-left">
+        <span class="game-title">REWIND STEAM NETWORKS</span>
+        <div class="level-tabs" role="group" aria-label="Level Select">
+          <button id="btn-level-1" class="level-btn active" data-level="1">Level 1</button>
+          <button id="btn-level-2" class="level-btn locked" data-level="2" disabled title="Complete Level 1 to unlock">
+            Level 2 🔒
+          </button>
+        </div>
+      </div>
+
+      <div class="hud-center">
+        <div class="stat-pill">
+          <span class="stat-label">PRESSURE</span>
+          <span id="hud-pressure" class="stat-value">0%</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-label">REWIND</span>
+          <span id="hud-rewind" class="stat-value">READY</span>
+        </div>
+      </div>
+
+      <div class="hud-right">
+        <button id="btn-restart" class="action-btn" title="Restart Level (R)">Restart</button>
+      </div>
+    </header>
+
+    <main id="canvas-stage">
+      <canvas id="game-canvas" width="960" height="540"></canvas>
+    </main>
+
+    <footer id="controls-bar">
+      <span><strong>Click</strong>: Select / Toggle Valve or Boiler</span>
+      <span><strong>Z / Right-Click</strong>: Rewind Selected Object</span>
+      <span><strong>R</strong>: Restart</span>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
